@@ -1,0 +1,49 @@
+body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.palette{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.box{
+    width: 50px;
+    height: 50px;
+    border: 1px solid #ccc;
+}
+
+/* Base Colors */
+.blue{
+    background: #2c3e50;
+}
+
+.green{
+    background: #1e7d32;
+}
+
+.orange{
+    background: #ef6c00;
+}
+
+.red{
+    background: #e53935;
+}
+
+/* Opacity Levels */
+.o1{opacity:1;}
+.o2{opacity:0.9;}
+.o3{opacity:0.8;}
+.o4{opacity:0.7;}
+.o5{opacity:0.6;}
+.o6{opacity:0.5;}
+.o7{opacity:0.4;}
