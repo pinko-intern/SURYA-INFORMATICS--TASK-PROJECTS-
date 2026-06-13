@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Shop Management</title>
+    <link rel="stylesheet" href="TASK-4.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>☕ Coffee Shop Management System</h1>
+
+    <div class="section">
+        <h2>Available Coffees</h2>
+        <div id="coffeeList"></div>
+    </div>
+
+    <div class="section">
+        <h2>Bill Details</h2>
+        <div id="bill">
+            No Orders Yet
+        </div>
+        <h3>Total Revenue: ₹<span id="revenue">0</span></h3>
+    </div>
+
+    <div class="section">
+        <h2>Admin Panel</h2>
+
+        <input type="text" id="coffeeName" placeholder="Coffee Name">
+        <input type="number" id="coffeePrice" placeholder="Price">
+        <input type="number" id="coffeeStock" placeholder="Stock">
+
+        <button onclick="addCoffee()">Add Coffee</button>
+    </div>
+
+</div>
+
+<script src="TASK-4.js"></script>
+</body>
+</html>
